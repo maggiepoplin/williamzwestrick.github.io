@@ -1,0 +1,8 @@
+const filterButtons=[...document.querySelectorAll('[data-filter]')], cards=[...document.querySelectorAll('.art-card')];let filter='all';
+filterButtons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;filterButtons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cards.forEach(c=>c.hidden=filter!=='all'&&c.dataset.kind!==filter);}));
+const dialog=document.querySelector('#lightbox'), view=document.querySelector('#lightbox-image'), mainImage=view.querySelector('img'), caption=document.querySelector('#lightbox-caption');let active=0;
+function showArtwork(index){active=index;const card=cards[index],source=card.querySelector('img');mainImage.src=source.src;mainImage.alt=source.alt;view.classList.toggle('crop-view',card.querySelector('.screen-crop')!==null);caption.replaceChildren(document.createTextNode(card.querySelector('.art-caption span').textContent));const small=document.createElement('small');small.textContent=card.querySelector('.art-caption small').textContent;caption.append(small);}
+function step(dir){const visible=cards.map((c,i)=>!c.hidden?i:-1).filter(i=>i!==-1);const i=visible.indexOf(active);showArtwork(visible[(i+dir+visible.length)%visible.length]);}
+cards.forEach((card,i)=>card.addEventListener('click',()=>{showArtwork(i);dialog.showModal();}));
+document.querySelector('.lightbox-close').addEventListener('click',()=>dialog.close());document.querySelector('.prev').addEventListener('click',()=>step(-1));document.querySelector('.next').addEventListener('click',()=>step(1));
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}if(e.key==='ArrowRight'){e.preventDefault();step(1);}});

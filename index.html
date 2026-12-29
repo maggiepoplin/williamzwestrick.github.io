@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The paintings, drawings, writings, and studio practice of William Zebediah Westrick.">
+<title>William Zebediah Westrick | Artist</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <a href="#top" class="wordmark">William Z. Westrick</a>
+  <nav aria-label="Main navigation">
+    <a href="#works">Works</a><a href="#writings">Writings</a><a href="#studio">Studio</a><a href="#artist">The Artist</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero hero-gallery">
+    <div class="gallery-intro">
+      <div class="small-rule"></div>
+      <p class="eyebrow">Paintings · Drawings · Writings</p>
+      <h1>William<br>Zebediah<br>Westrick<span class="period">.</span></h1>
+      <p class="hero-sub">A collection of work and reflections on the human experience.</p>
+      <a class="action" href="#works">Enter the exhibition</a>
+    </div>
+    <figure class="gallery-hero-art">
+      <img src="assets/IMG_4073.webp" alt="A loosely rendered seated bearded figure in a warm, earthy interior">
+      <figcaption>Painting &nbsp;·&nbsp; From the artist’s collection</figcaption>
+    </figure>
+  </section>
+  <section id="works" class="work-section section-pad">
+    <div class="section-heading">
+      <div><p class="eyebrow">The exhibition</p><h2>Selected works</h2></div>
+      <div class="filters" role="group" aria-label="Filter artworks">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="painting" aria-pressed="false">Painting</button>
+        <button data-filter="drawing" aria-pressed="false">Drawing</button>
+      </div>
+    </div>
+    <div class="works-grid">
+      <button class="art-card" data-kind="painting" data-index="0"><span class="art-image"><img src="assets/IMG_4073.webp" alt="Seated figure in a warm interior"></span><span class="art-caption"><span>Seated figure</span><small>Painting</small></span></button>
+      <button class="art-card" data-kind="drawing" data-index="1"><span class="art-image"><img src="assets/IMG_4074.webp" alt="Pencil sketch of a seated man"></span><span class="art-caption"><span>Seated study</span><small>Drawing</small></span></button>
+      <button class="art-card" data-kind="painting" data-index="2"><span class="art-image"><img src="assets/IMG_4077.webp" alt="Painted portrait of a man with a dark beard"></span><span class="art-caption"><span>Portrait study</span><small>Painting</small></span></button>
+      <button class="art-card" data-kind="drawing" data-index="3"><span class="art-image"><img src="assets/IMG_4075.webp" alt="Two figures holding hands in red lines"></span><span class="art-caption"><span>Two figures</span><small>Drawing</small></span></button>
+      <button class="art-card" data-kind="drawing" data-index="4"><span class="art-image screen-crop"><img src="assets/IMG_4076.webp" alt="Sketchbook page with two figure studies in black and red"></span><span class="art-caption"><span>The Scotsman — concept</span><small>Drawing</small></span></button>
+      <button class="art-card" data-kind="painting" data-index="5"><span class="art-image"><img src="assets/IMG_4072.webp" alt="Colorful painting of historic buildings and a stone bridge"></span><span class="art-caption"><span>Architectural view</span><small>Painting</small></span></button>
+    </div>
+    <p class="catalog-note">Descriptive labels are temporary, pending William’s own titles and details.</p>
+  </section>
+  <section id="writings" class="writing-section section-pad">
+    <div class="writing-visual"><img src="assets/IMG_4075.webp" alt="An expressive red line drawing on textured paper"></div>
+    <div class="writing-copy">
+      <p class="eyebrow">The written word</p>
+      <h2>Notes &<br><em>reflections.</em></h2>
+      <p>Alongside his paintings and drawings, William writes about art and the ideas that inform his practice. This space will hold his essays, reflections, and observations in his own words.</p>
+      <span class="future-note">Selected writings to be added.</span>
+    </div>
+  </section>
+  <section id="studio" class="studio-section section-pad">
+    <div class="studio-copy"><p class="eyebrow">In the studio</p><h2>Work in progress</h2><p>A place for films of William painting and drawing, and a closer look at how each work takes shape.</p><span class="future-note">Studio films to be added.</span></div>
+    <figure class="studio-picture"><img src="assets/IMG_4077.webp" alt="Painting on a paint-marked easel in the studio"><figcaption>From the studio</figcaption></figure>
+  </section>
+  <section id="artist" class="artist-section section-pad">
+    <p class="eyebrow">About the artist</p>
+    <h2>William Zebediah Westrick</h2>
+    <div class="artist-copy"><p>A scholar at heart, William is drawn to philosophy, the human figure, and the emotional possibilities of paint and drawing.</p><p>This independent exhibition brings together his artwork, practice, and writing. It is a place to spend time with the work, not a commercial gallery.</p></div>
+  </section>
+</main>
+<footer><span>William Zebediah Westrick</span><span>Works · Writings · Studio</span><a href="#top">Back to top</a></footer>
+<dialog id="lightbox" aria-labelledby="lightbox-caption">
+  <div class="lightbox-shell">
+    <button class="lightbox-close" aria-label="Close artwork">×</button>
+    <div class="lightbox-stage"><button class="prev" aria-label="Previous artwork">‹</button><div class="lightbox-image" id="lightbox-image"><img alt=""></div><button class="next" aria-label="Next artwork">›</button></div>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</dialog>
+</body>
+</html>
